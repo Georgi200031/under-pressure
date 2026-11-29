@@ -1,41 +1,42 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Under Pressure — an independent journal and public Bitcoin address archive.">
-  <title>Under Pressure</title>
-  <link rel="stylesheet" href="./style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Under Pressure — a personal journal and public archive.">
+<meta name="theme-color" content="#101311">
+<title>Under Pressure</title>
+<style>
+:root{color-scheme:dark;--ink:#101311;--paper:#eef2e9;--muted:#aab4a8;--line:#353f35;--acid:#c7ff50;font-family:system-ui,sans-serif;background:var(--ink);color:var(--paper)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}a{color:inherit;text-underline-offset:.25em}a:focus-visible,summary:focus-visible{outline:2px solid var(--acid);outline-offset:5px}.wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}.mono,nav,summary,footer{font-family:Consolas,"Courier New",monospace}header{border-bottom:1px solid var(--line)}nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px;font-size:.88rem}nav a{text-decoration:none}nav a:hover,summary:hover{color:var(--acid)}.brand{color:var(--acid);font-weight:700}.links{display:flex;gap:clamp(12px,4vw,34px)}
+.hero{background:radial-gradient(ellipse at 80% 55%,#26351d88,transparent 55%),repeating-linear-gradient(0deg,transparent 0 5px,#ffffff09 5px 6px);border-bottom:1px solid var(--line)}.hero-inner{position:relative;padding:clamp(66px,10vw,125px) 0;isolation:isolate}.hero-inner::after{content:"";position:absolute;inset:15% 0 15% 58%;z-index:-1;background:repeating-radial-gradient(ellipse at 69% 52%,transparent 0 17px,#9cd34829 18px 19px,transparent 20px 29px);mask-image:radial-gradient(ellipse,#000 20%,transparent 73%);pointer-events:none}h1{margin:0;font-size:clamp(3rem,13vw,10rem);line-height:.85;letter-spacing:-.09em;text-transform:uppercase;font-weight:900}h1 span{display:block;color:var(--acid)}.intro{max-width:37ch;margin:28px 0;color:var(--muted);font-size:clamp(1rem,2vw,1.22rem);line-height:1.6}.button{display:inline-flex;gap:1ch;padding:.85rem 1rem;background:var(--acid);color:var(--ink);font-weight:700;text-decoration:none}.button:hover{background:var(--paper)}
+.content{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(30px,7vw,98px);padding-block:66px 85px}h2{font-size:2rem;letter-spacing:-.05em;margin:0 0 20px}details,.archive{padding:20px;border:1px solid var(--line);background:#171c17}summary{cursor:pointer;font-weight:700}.content p{color:var(--muted);line-height:1.65;margin:12px 0 0}.archive p{margin:0}footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:.85rem}@media(max-width:640px){.wrap{width:calc(100% - 32px)}.content{grid-template-columns:1fr;padding-block:44px}.hero-inner::after{inset:5% 0 10% 28%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.archive h3{margin:0;font-size:1rem}.archive dl{margin:16px 0 0}.archive dt{color:var(--muted);margin-top:14px}.archive dd{margin:5px 0 0;overflow-wrap:anywhere}.archive code{font-size:.9rem}
+</style>
 </head>
 <body id="top">
-  <a class="skip" href="#main">Skip to content</a>
-  <header><nav class="shell" aria-label="Main navigation">
-    <a class="identity" href="#top">UP<span>_</span></a>
-    <div class="nav-links"><a href="#journal">Journal</a><a href="#archive">Archive</a></div>
-  </nav></header>
-  <main id="main">
-    <section class="hero" aria-labelledby="title"><div class="shell hero-inner">
-      <h1 id="title">UNDER<span>PRESSURE</span></h1>
-      <p>A personal journal about technology and whatever else I feel like writing about.</p>
-      <a class="button" href="#journal">Read the journal <span aria-hidden="true">↘</span></a>
-    </div></section>
-    <div class="shell content">
-      <section id="journal">
-        <h2>Journal</h2>
-        <details open><summary>The beginning</summary><p>This is Under Pressure. I’ll post notes, ideas, and things from around the web worth keeping.</p></details>
-      </section>
-      <section id="archive">
-        <h2>Archive</h2>
-        <div class="panel">
-          <h3>Public Bitcoin addresses</h3>
-          <dl><dt>Wallet 1</dt><dd><code>19wCFh3wAqqWE9SNJu6QyBmCVX68zVGLH5</code></dd>
-          <dt>Wallet 2</dt><dd><code>1AxhH9CKkP1WBoT9bF1jFQo2nEdPDooP4i</code></dd></dl>
-        </div>
-      </section>
-    </div>
-  </main>
-  <footer><div class="shell"><span>Under Pressure</span><a href="#top">Back to top ↑</a></div></footer>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#top">[ UNDER PRESSURE ]</a><div class="links"><a href="#journal">Journal</a><a href="#archive">Archive</a></div></nav></header>
+<main>
+<section class="hero" aria-labelledby="title"><div class="wrap hero-inner"><h1 id="title">Under<span>Pressure</span></h1><p class="intro">A personal journal about technology and whatever else I feel like writing about.</p><a class="button mono" href="#journal">Read the journal <span aria-hidden="true">↘</span></a></div></section>
+<div class="wrap content">
+<section id="journal"><h2>Journal</h2><article><details><summary>The beginning</summary><p>This is Under Pressure. I’ll post notes, ideas, and things from around the web worth keeping.</p></details></article></section>
+<section id="archive"><h2>Archive</h2><div class="archive"><h3>Public Bitcoin addresses</h3><dl>
+<dt>Wallet 1</dt>
+<dd>
+    <a href="../product/product_1.html">
+        <code>19wCFh3wAqqWE9SNJu6QyBmCVX68zVGLH5</code>
+    </a>
+</dd>
+
+<dt>Wallet 2</dt>
+<dd>
+    <a href="../product/product_2.html">
+        <code>1AxhH9CKkP1WBoT9bF1jFQo2nEdPDooP4i</code>
+    </a>
+</dd>
+</dl></div></section>
+</div>
+</main>
+<footer><div class="wrap">Under Pressure</div></footer>
 </body>
 </html>
